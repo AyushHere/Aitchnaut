@@ -1,0 +1,19 @@
+// .social-links {
+//     i {
+//         color: #462d86
+//     }
+
+//     a {
+//         color: #462d86
+//     }
+// }
+a {
+    color: #462d86;
+    text-decoration: none;
+    margin: 0 8px;
+
+    &:hover {
+        color: white;
+        text-decoration: none;
+    }
+}
